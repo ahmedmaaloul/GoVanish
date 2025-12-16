@@ -1,0 +1,16 @@
+# Binaries
+govanish
+
+# OS specific
+.DS_Store
+
+# Go
+vendor/
+
+# Local storage
+uploads/*
+!uploads/.gitkeep
+
+# IDEs
+.idea/
+.vscode/
